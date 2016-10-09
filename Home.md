@@ -15,6 +15,23 @@ https://spring.io/guides/tutorials/spring-security-and-angular-js/
 
 https://spring.io/blog/2015/01/12/spring-and-angular-js-a-secure-single-page-application
 
-## Kursy NBP (tabela A)
+## Kursy NBP
+Web service NBP: http://api.nbp.pl/
 
+Pobieranie kursów z tabeli:
+http://api.nbp.pl/api/exchangerates/tables/{table}/
+
+### tabela A
+XML (nie przez API):
 http://www.nbp.pl/kursy/xml/a187z160927.xml
+
+XML (przez API):
+http://api.nbp.pl/api/exchangerates/tables/A/
+
+JSON (przez API):
+http://api.nbp.pl/api/exchangerates/tables/A/?format=json
+
+### kurs wybranej waluty
+**USD**: http://api.nbp.pl/api/exchangerates/rates/A/usd/?format=json
+
+**USD dzisiaj**: http://api.nbp.pl/api/exchangerates/rates/A/usd/today/?format=json
